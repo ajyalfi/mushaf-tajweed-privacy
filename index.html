@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>سياسة الخصوصية - مصحف تجويد</title>
+<meta name="description" content="سياسة الخصوصية لتطبيق مصحف تجويد (com.tajweed.mushaf) - Privacy Policy">
+<style>
+  :root {
+    --bg: #faf8f3;
+    --card: #ffffff;
+    --text: #1f2a24;
+    --muted: #5b6760;
+    --accent: #1e6b4f;
+    --border: #e4e0d6;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #121614;
+      --card: #1b211e;
+      --text: #e6ebe8;
+      --muted: #9aa8a1;
+      --accent: #5cc49a;
+      --border: #2c3531;
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg: #121614;
+    --card: #1b211e;
+    --text: #e6ebe8;
+    --muted: #9aa8a1;
+    --accent: #5cc49a;
+    --border: #2c3531;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: "Segoe UI", Tahoma, "Noto Naskh Arabic", "Noto Sans Arabic", Arial, sans-serif;
+    line-height: 1.8;
+    font-size: 16px;
+  }
+  main { max-width: 760px; margin: 0 auto; padding: 24px 16px 48px; }
+  section.lang {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 20px 20px 8px;
+    margin-bottom: 28px;
+  }
+  h1 { font-size: 1.6rem; margin: 0 0 4px; color: var(--accent); line-height: 1.4; }
+  h2 { font-size: 1.15rem; margin: 22px 0 6px; color: var(--accent); }
+  p, li { overflow-wrap: anywhere; }
+  ul { padding-inline-start: 22px; margin: 6px 0; }
+  .meta { color: var(--muted); font-size: 0.92rem; margin: 0 0 12px; }
+  code { font-family: Consolas, "Courier New", monospace; font-size: 0.92em; direction: ltr; unicode-bidi: embed; }
+  a { color: var(--accent); }
+  nav { text-align: center; margin-bottom: 18px; font-size: 0.95rem; }
+  footer { text-align: center; color: var(--muted); font-size: 0.85rem; }
+</style>
+</head>
+<body>
+<main>
+<nav><a href="#ar">العربية</a> · <a href="#en">English</a></nav>
+
+<section class="lang" id="ar" dir="rtl" lang="ar">
+  <h1>سياسة الخصوصية — تطبيق «مصحف تجويد»</h1>
+  <p class="meta">معرّف الحزمة: <code>com.tajweed.mushaf</code><br>تاريخ السريان: 29 نوفمبر 2026</p>
+
+  <p>توضّح هذه السياسة كيف يتعامل تطبيق «مصحف تجويد» مع بياناتك. التطبيق مصحف يعمل دون اتصال بالإنترنت، ويتضمّن متابعة التلاوة عبر الميكروفون، وتتبّع الحفظ، والتفسير، والاستماع لتلاوات القرّاء، وألوان التجويد.</p>
+
+  <h2>1. الميكروفون والتعرّف على الصوت</h2>
+  <p>يستخدم التطبيق الميكروفون لمتابعة تلاوتك فقط عند تفعيلك لهذه الميزة. يجري التعرّف على الكلام بالكامل على جهازك باستخدام نموذج محلي (sherpa-onnx). لا يُسجَّل الصوت في ذاكرة الجهاز، ولا يُرفع إلى أي خادم، ولا يُشارك مع أي جهة.</p>
+
+  <h2>2. البيانات المحفوظة على جهازك</h2>
+  <p>يُحفظ تقدّمك في الحفظ، والعلامات المرجعية، والإحصاءات، والإعدادات محليًا على جهازك فقط.</p>
+
+  <h2>3. تسجيل الدخول بحساب Google (اختياري)</h2>
+  <ul>
+    <li>إذا اخترت تسجيل الدخول بحساب Google، يحفظ التطبيق ملف مزامنة في مجلد التطبيق الخاص المخفي (<code>appDataFolder</code>) داخل Google Drive الخاص بك، باستخدام الصلاحية <code>drive.appdata</code> فقط.</li>
+    <li>لا يمكن للمطوّر الوصول إلى هذا الملف؛ فهو محفوظ في حسابك أنت.</li>
+    <li>يُستخدم اسم الحساب والبريد الإلكتروني فقط لعرض الحساب المسجَّل وإجراء المزامنة.</li>
+    <li>يمكنك تسجيل الخروج في أي وقت وحذف البيانات. ويمكن إزالة بيانات التطبيق بإلغاء تثبيته، أو من إعدادات Google Drive عبر «إدارة التطبيقات» (Manage apps).</li>
+  </ul>
+
+  <h2>4. استخدام الشبكة</h2>
+  <ul>
+    <li>تُنزَّل تلاوات القرّاء من مصادر صوتية قرآنية عامة: <code>everyayah.com</code> و<code>mp3quran.net</code>.</li>
+    <li>تُنزَّل كتب التفسير الاختيارية من شبكة jsDelivr CDN (المستودع <code>spa5k/tafsir_api</code>).</li>
+    <li>لا تُرسل هذه الطلبات سوى معلومات الطلب المعتادة (عنوان IP ووكيل المستخدم user-agent) إلى تلك الجهات.</li>
+  </ul>
+
+  <h2>5. ما لا يفعله التطبيق</h2>
+  <ul>
+    <li>لا إعلانات.</li>
+    <li>لا أدوات تحليلات ولا تتبّع.</li>
+    <li>لا بيع ولا مشاركة للبيانات الشخصية.</li>
+  </ul>
+
+  <h2>6. الأطفال</h2>
+  <p>لا يجمع التطبيق أي بيانات من الأطفال غير ما هو موضّح أعلاه.</p>
+
+  <h2>7. التغييرات على هذه السياسة</h2>
+  <p>قد نحدّث هذه السياسة عند الحاجة، وسيُنشر أي تحديث في هذه الصفحة مع تعديل تاريخ السريان.</p>
+
+  <h2>8. التواصل</h2>
+  <p>لأي استفسار حول الخصوصية: <a href="mailto:ahmed0598831095@gmail.com">ahmed0598831095@gmail.com</a></p>
+</section>
+
+<section class="lang" id="en" dir="ltr" lang="en">
+  <h1>Privacy Policy — “مصحف تجويد” (Tajweed Mushaf)</h1>
+  <p class="meta">Package: <code>com.tajweed.mushaf</code><br>Effective date: 29 November 2026</p>
+
+  <p>This policy explains how the “مصحف تجويد” app handles your data. The app is an offline Quran mushaf with recitation following through the microphone, memorization tracking, tafsir, reciter audio playback, and tajweed colours.</p>
+
+  <h2>1. Microphone and speech recognition</h2>
+  <p>The app uses the microphone only to follow your recitation when you turn that feature on. Speech recognition runs entirely on your device using a local sherpa-onnx model. Audio is not recorded to storage, not uploaded, and not shared with anyone.</p>
+
+  <h2>2. Data stored on your device</h2>
+  <p>Your progress, bookmarks, stats, and settings are stored locally on your device.</p>
+
+  <h2>3. Optional Google sign-in</h2>
+  <ul>
+    <li>If you choose to sign in with Google, the app saves a sync file in your own Google Drive <code>appDataFolder</code>, a private, hidden app folder, using only the <code>drive.appdata</code> scope.</li>
+    <li>The developer has no access to this file. It stays in your account.</li>
+    <li>Your account name and email are used only to show who is signed in and to perform the sync.</li>
+    <li>You can sign out at any time and delete the data. App data can also be removed by uninstalling the app, or in Google Drive settings under “Manage apps”.</li>
+  </ul>
+
+  <h2>4. Network use</h2>
+  <ul>
+    <li>Reciter audio is downloaded from public Quran audio sources: <code>everyayah.com</code> and <code>mp3quran.net</code>.</li>
+    <li>Optional tafsir books are downloaded from the jsDelivr CDN (<code>spa5k/tafsir_api</code>).</li>
+    <li>These requests send only standard request information (IP address and user-agent) to those hosts.</li>
+  </ul>
+
+  <h2>5. What the app does not do</h2>
+  <ul>
+    <li>No ads.</li>
+    <li>No analytics and no tracking.</li>
+    <li>No selling or sharing of personal data.</li>
+  </ul>
+
+  <h2>6. Children</h2>
+  <p>The app collects no data from children beyond what is described above.</p>
+
+  <h2>7. Changes to this policy</h2>
+  <p>This policy may be updated when needed. Any update will be posted on this page with a revised effective date.</p>
+
+  <h2>8. Contact</h2>
+  <p>For any privacy question: <a href="mailto:ahmed0598831095@gmail.com">ahmed0598831095@gmail.com</a></p>
+</section>
+
+<footer>© 2026 مصحف تجويد</footer>
+</main>
+</body>
+</html>
