@@ -71,7 +71,7 @@
   <p>توضّح هذه السياسة كيف يتعامل تطبيق «مصحف تجويد» مع بياناتك. التطبيق مصحف يعمل دون اتصال بالإنترنت، ويتضمّن متابعة التلاوة عبر الميكروفون، وتتبّع الحفظ، والتفسير، والاستماع لتلاوات القرّاء، وألوان التجويد.</p>
 
   <h2>1. الميكروفون والتعرّف على الصوت</h2>
-  <p>يستخدم التطبيق الميكروفون لمتابعة تلاوتك فقط عند تفعيلك لهذه الميزة. يجري التعرّف على التلاوة بالكامل على جهازك: بنموذج TajweedFormer من Quran Lab عبر مكتبتها (SDK)، أو بنموذج محلي مضمَّن (sherpa-onnx) احتياطًا. لا يُرفع صوتك إلى أي خادم ولا يُشارك مع أي جهة.</p>
+  <p>يستخدم التطبيق الميكروفون لمتابعة تلاوتك فقط عند تفعيلك لهذه الميزة. يجري التعرّف على التلاوة بالكامل على جهازك: بنموذج تعرّف على التلاوة من مزوّد خارجي عبر مكتبته البرمجية (SDK)، أو بنموذج محلي مضمَّن احتياطًا. لا يُرفع صوتك إلى أي خادم ولا يُشارك مع أي جهة.</p>
   <p>إذا كانت ميزة «حفظ تسجيل التسميع» مفعّلة، يُحفظ تسجيل جلساتك على جهازك فقط لتستمع إليه، ويمكنك حذفه في أي وقت، ولا يُرفع إلى أي مكان ولا يدخل في النسخ الاحتياطي السحابي.</p>
 
   <h2>2. البيانات المحفوظة على جهازك</h2>
@@ -89,7 +89,7 @@
   <ul>
     <li>تُنزَّل تلاوات القرّاء من مصادر صوتية قرآنية عامة: <code>everyayah.com</code> و<code>mp3quran.net</code> و<code>audio-cdn.tarteel.ai</code>، مع توقيت الكلمات من <code>api.quran.com</code> و<code>qul.tarteel.ai</code>.</li>
     <li>تُنزَّل كتب التفسير الاختيارية من شبكة jsDelivr CDN (المستودع <code>spa5k/tafsir_api</code>).</li>
-    <li>مكتبة Quran Lab (المحرّك المطوّر للتسميع): تنزّل النموذج مرة واحدة على جهازك من خوادم Quran Lab، وتتحقق من أن التطبيق أصلي (عبر خدمة التحقق من Google Play)، وترسل إلى Quran Lab إحصاءات استخدام يومية مجمّعة لا تتضمّن صوتك ولا ما تقرؤه. انظر سياسة Quran Lab: <code>sdk.quranlab.ai</code>.</li>
+    <li>مكتبة محرّك التسميع (من مزوّد خارجي): تنزّل النموذج مرة واحدة على جهازك من خوادم المزوّد، وتتحقق من أن التطبيق أصلي (عبر خدمة التحقق من Google Play)، وترسل إلى المزوّد إحصاءات استخدام يومية مجمّعة لا تتضمّن صوتك ولا ما تقرؤه.</li>
     <li>لا تُرسل هذه الطلبات سوى معلومات الطلب المعتادة (عنوان IP ووكيل المستخدم user-agent) إلى تلك الجهات.</li>
   </ul>
 
@@ -117,7 +117,7 @@
   <p>This policy explains how the “مصحف تجويد” app handles your data. The app is an offline Quran mushaf with recitation following through the microphone, memorization tracking, tafsir, reciter audio playback, and tajweed colours.</p>
 
   <h2>1. Microphone and speech recognition</h2>
-  <p>The app uses the microphone only to follow your recitation when you turn that feature on. Recognition runs entirely on your device: with Quran Lab's TajweedFormer model through its SDK, or with a bundled local sherpa-onnx model as a fallback. Your audio is never uploaded or shared.</p>
+  <p>The app uses the microphone only to follow your recitation when you turn that feature on. Recognition runs entirely on your device: with a third-party recitation recognition model through its provider's SDK, or with a bundled local model as a fallback. Your audio is never uploaded or shared.</p>
   <p>If "Save recitation recordings" is on, your sessions are saved on your device only so you can listen to them; you can delete them at any time, and they are not uploaded or included in cloud backup.</p>
 
   <h2>2. Data stored on your device</h2>
@@ -135,7 +135,7 @@
   <ul>
     <li>Reciter audio is downloaded from public Quran audio sources: <code>everyayah.com</code>, <code>mp3quran.net</code> and <code>audio-cdn.tarteel.ai</code>, with word timings from <code>api.quran.com</code> and <code>qul.tarteel.ai</code>.</li>
     <li>Optional tafsir books are downloaded from the jsDelivr CDN (<code>spa5k/tafsir_api</code>).</li>
-    <li>Quran Lab SDK (the improved recitation engine): downloads its model once to your device from Quran Lab servers, verifies the app is genuine (via Google Play integrity attestation), and sends Quran Lab aggregated daily usage counts that contain neither your audio nor what you recite. See Quran Lab's policy at <code>sdk.quranlab.ai</code>.</li>
+    <li>Recitation engine SDK (from a third-party provider): downloads its model once to your device from the provider's servers, verifies the app is genuine (via Google Play integrity attestation), and sends the provider aggregated daily usage counts that contain neither your audio nor what you recite.</li>
     <li>These requests send only standard request information (IP address and user-agent) to those hosts.</li>
   </ul>
 
